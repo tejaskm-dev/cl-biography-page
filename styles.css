@@ -5,70 +5,91 @@
 }
 
 body {
-  background-color: #f8f7fc;
-  color: #333333;
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
   margin: 0;
-  padding: 2.5rem 1.25rem;
+  background-color: #f8f5ef;
+  color: #24211e;
+  font-family: "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.68;
+  padding: clamp(2rem, 6vw, 4.5rem) 1.25rem;
 }
 
-.bio-card {
-  max-width: 720px;
+.sheet {
+  max-width: 680px;
   margin: 0 auto;
-  background-color: #ffffff;
-  padding: 2.5rem 2.25rem;
-  border-radius: 12px;
-  box-shadow: 0 8px 28px rgba(45, 22, 82, 0.08);
+}
+
+.eyebrow {
+  margin: 0 0 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7c746b;
 }
 
 h1 {
   color: hotpink;
-  font-size: 2.25rem;
-  font-family: Georgia, "Times New Roman", Times, serif;
+  font-family: "Newsreader", Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 6vw, 3.35rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.45rem;
   border-bottom: 10px dotted purple;
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.4rem;
-}
-
-h2 {
-  font-size: 1.45rem;
-  font-style: italic;
-  color: #2d1b4e;
-  margin: 1.75rem 0 0.75rem;
 }
 
 .job-title {
-  color: #6f6f78;
-  font-weight: 700;
-  font-size: 1.05rem;
-  margin-bottom: 1.25rem;
+  color: #6b635b;
+  font-weight: 600;
+  font-size: 1.06rem;
+  margin-bottom: 1.8rem;
 }
 
-p {
-  margin: 0 0 1rem;
-  font-size: 1rem;
-}
-
-.skills-list {
+.prose p {
   margin: 0 0 1.25rem;
-  padding-left: 1.25rem;
+  font-size: 1.06rem;
+  color: #2f2b27;
+  text-wrap: pretty;
 }
 
-.skills-list li {
-  margin-bottom: 0.35rem;
+h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.55rem;
+  color: #1f1b18;
+  margin: 2.25rem 0 0.85rem;
+}
+
+.focus-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #dfd8cc;
+}
+
+.focus-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #dfd8cc;
+  font-size: 0.98rem;
+  color: #3a342e;
+}
+
+.focus-list strong {
+  color: #1c1917;
 }
 
 .contact-details {
   background-color: #eeeeee;
   border: 5px solid purple;
-  border-radius: 6px;
-  padding: 1.25rem 1.5rem 1.25rem 2.25rem;
+  padding: 1.35rem 1.5rem 1.35rem 2.2rem;
   margin: 0;
 }
 
 .contact-details li {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.98rem;
 }
 
 .contact-details li:last-child {
@@ -77,27 +98,13 @@ p {
 
 a:link,
 a:visited {
-  color: #fb6542;
+  color: #c84b31;
   font-weight: 600;
+  text-underline-offset: 3px;
 }
 
 a:hover,
 a:focus-visible {
   color: green;
   text-decoration: none;
-  outline-offset: 2px;
-}
-
-@media (max-width: 560px) {
-  body {
-    padding: 1.25rem 0.75rem;
-  }
-
-  .bio-card {
-    padding: 1.5rem 1.25rem;
-  }
-
-  h1 {
-    font-size: 1.85rem;
-  }
 }
